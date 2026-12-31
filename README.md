@@ -20,7 +20,7 @@ Client work, in plain HTML, CSS and JavaScript:
 
 **[Onigiri Edorin](https://github.com/Pil-08/Onigiri-Edorin)**, a Japanese and Korean food shop, in three languages. [See it live](https://onigiri-edorin.pages.dev)
 
-**[La Commande](https://github.com/Pil-08/LA-COMMANDE)** is my own brand for this work, with 16 demo sites for made-up businesses. [See it live](https://la-commande.pages.dev)
+**La Commande** is my own brand for this work, with 17 demo sites for made-up businesses. [See it live](https://la-commande.pages.dev)
 
 ## Contact
 
